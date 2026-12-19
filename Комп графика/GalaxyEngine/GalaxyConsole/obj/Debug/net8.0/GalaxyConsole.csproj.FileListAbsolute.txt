@@ -1,0 +1,43 @@
+C:\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\GalaxyConsole.exe
+C:\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\GalaxyConsole.deps.json
+C:\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\GalaxyConsole.runtimeconfig.json
+C:\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\GalaxyConsole.dll
+C:\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\GalaxyConsole.pdb
+C:\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\GalaxyEngine.dll
+C:\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\GalaxyEngine.pdb
+C:\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\GalaxyConsole.csproj.AssemblyReference.cache
+C:\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\GalaxyConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\GalaxyConsole.AssemblyInfoInputs.cache
+C:\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\GalaxyConsole.AssemblyInfo.cs
+C:\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\GalaxyConsole.csproj.CoreCompileInputs.cache
+C:\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\GalaxyCo.A22AAF83.Up2Date
+C:\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\GalaxyConsole.dll
+C:\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\refint\GalaxyConsole.dll
+C:\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\GalaxyConsole.pdb
+C:\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\GalaxyConsole.genruntimeconfig.cache
+C:\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\ref\GalaxyConsole.dll
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\GalaxyConsole.exe
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\GalaxyConsole.deps.json
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\GalaxyConsole.runtimeconfig.json
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\GalaxyConsole.runtimeconfig.dev.json
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\GalaxyConsole.dll
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\GalaxyConsole.pdb
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\GalaxyEngine.dll
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\bin\Debug\net8.0\GalaxyEngine.pdb
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\GalaxyConsole.csproj.AssemblyReference.cache
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\GalaxyConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\GalaxyConsole.AssemblyInfoInputs.cache
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\GalaxyConsole.AssemblyInfo.cs
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\GalaxyConsole.csproj.CoreCompileInputs.cache
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\GalaxyCo.A22AAF83.Up2Date
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\GalaxyConsole.dll
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\refint\GalaxyConsole.dll
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\GalaxyConsole.pdb
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\GalaxyConsole.genruntimeconfig.cache
+C:\Users\honda\3 курс\Комп модель\GalaxyEngine\GalaxyConsole\obj\Debug\net8.0\ref\GalaxyConsole.dll

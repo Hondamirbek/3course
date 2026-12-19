@@ -1,0 +1,11 @@
+C:\Комп модель\ConsoleApp\GalaxyEngine\bin\Debug\net6.0\GalaxyEngine.deps.json
+C:\Комп модель\ConsoleApp\GalaxyEngine\bin\Debug\net6.0\GalaxyEngine.dll
+C:\Комп модель\ConsoleApp\GalaxyEngine\bin\Debug\net6.0\GalaxyEngine.pdb
+C:\Комп модель\ConsoleApp\GalaxyEngine\obj\Debug\net6.0\GalaxyEngine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Комп модель\ConsoleApp\GalaxyEngine\obj\Debug\net6.0\GalaxyEngine.AssemblyInfoInputs.cache
+C:\Комп модель\ConsoleApp\GalaxyEngine\obj\Debug\net6.0\GalaxyEngine.AssemblyInfo.cs
+C:\Комп модель\ConsoleApp\GalaxyEngine\obj\Debug\net6.0\GalaxyEngine.csproj.CoreCompileInputs.cache
+C:\Комп модель\ConsoleApp\GalaxyEngine\obj\Debug\net6.0\GalaxyEngine.dll
+C:\Комп модель\ConsoleApp\GalaxyEngine\obj\Debug\net6.0\refint\GalaxyEngine.dll
+C:\Комп модель\ConsoleApp\GalaxyEngine\obj\Debug\net6.0\GalaxyEngine.pdb
+C:\Комп модель\ConsoleApp\GalaxyEngine\obj\Debug\net6.0\ref\GalaxyEngine.dll

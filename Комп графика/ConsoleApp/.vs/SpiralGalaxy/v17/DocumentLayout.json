@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u041A\u043E\u043C\u043F \u043C\u043E\u0434\u0435\u043B\u044C\\ConsoleApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5651D618-55B6-473B-B961-FD12B79D5B4C}|ConsoleApp\\ConsoleApp.csproj|c:\\\u043A\u043E\u043C\u043F \u043C\u043E\u0434\u0435\u043B\u044C\\consoleapp\\consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5651D618-55B6-473B-B961-FD12B79D5B4C}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D336560-3AD6-40C9-B9A8-7A5439EEBDC1}|GalaxyEngine\\GalaxyEngine.csproj|c:\\\u043A\u043E\u043C\u043F \u043C\u043E\u0434\u0435\u043B\u044C\\consoleapp\\galaxyengine\\galaxyengine.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3D336560-3AD6-40C9-B9A8-7A5439EEBDC1}|GalaxyEngine\\GalaxyEngine.csproj|solutionrelative:galaxyengine\\galaxyengine.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D336560-3AD6-40C9-B9A8-7A5439EEBDC1}|GalaxyEngine\\GalaxyEngine.csproj|c:\\\u043A\u043E\u043C\u043F \u043C\u043E\u0434\u0435\u043B\u044C\\consoleapp\\galaxyengine\\models\\star.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D336560-3AD6-40C9-B9A8-7A5439EEBDC1}|GalaxyEngine\\GalaxyEngine.csproj|solutionrelative:galaxyengine\\models\\star.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D336560-3AD6-40C9-B9A8-7A5439EEBDC1}|GalaxyEngine\\GalaxyEngine.csproj|c:\\\u043A\u043E\u043C\u043F \u043C\u043E\u0434\u0435\u043B\u044C\\consoleapp\\galaxyengine\\spiralgalaxyengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D336560-3AD6-40C9-B9A8-7A5439EEBDC1}|GalaxyEngine\\GalaxyEngine.csproj|solutionrelative:galaxyengine\\spiralgalaxyengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GalaxyEngine.csproj",
+              "DocumentMoniker": "C:\\\u041A\u043E\u043C\u043F \u043C\u043E\u0434\u0435\u043B\u044C\\ConsoleApp\\GalaxyEngine\\GalaxyEngine.csproj",
+              "RelativeDocumentMoniker": "GalaxyEngine\\GalaxyEngine.csproj",
+              "ToolTip": "C:\\\u041A\u043E\u043C\u043F \u043C\u043E\u0434\u0435\u043B\u044C\\ConsoleApp\\GalaxyEngine\\GalaxyEngine.csproj",
+              "RelativeToolTip": "GalaxyEngine\\GalaxyEngine.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-21T21:46:38.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Star.cs",
+              "DocumentMoniker": "C:\\\u041A\u043E\u043C\u043F \u043C\u043E\u0434\u0435\u043B\u044C\\ConsoleApp\\GalaxyEngine\\Models\\Star.cs",
+              "RelativeDocumentMoniker": "GalaxyEngine\\Models\\Star.cs",
+              "ToolTip": "C:\\\u041A\u043E\u043C\u043F \u043C\u043E\u0434\u0435\u043B\u044C\\ConsoleApp\\GalaxyEngine\\Models\\Star.cs",
+              "RelativeToolTip": "GalaxyEngine\\Models\\Star.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T21:44:18.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SpiralGalaxyEngine.cs",
+              "DocumentMoniker": "C:\\\u041A\u043E\u043C\u043F \u043C\u043E\u0434\u0435\u043B\u044C\\ConsoleApp\\GalaxyEngine\\SpiralGalaxyEngine.cs",
+              "RelativeDocumentMoniker": "GalaxyEngine\\SpiralGalaxyEngine.cs",
+              "ToolTip": "C:\\\u041A\u043E\u043C\u043F \u043C\u043E\u0434\u0435\u043B\u044C\\ConsoleApp\\GalaxyEngine\\SpiralGalaxyEngine.cs",
+              "RelativeToolTip": "GalaxyEngine\\SpiralGalaxyEngine.cs",
+              "ViewState": "AgIAABMAAAAAAgAAAAApwCAAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T21:43:14.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\\u041A\u043E\u043C\u043F \u043C\u043E\u0434\u0435\u043B\u044C\\ConsoleApp\\ConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Program.cs",
+              "ToolTip": "C:\\\u041A\u043E\u043C\u043F \u043C\u043E\u0434\u0435\u043B\u044C\\ConsoleApp\\ConsoleApp\\Program.cs",
+              "RelativeToolTip": "ConsoleApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T21:40:37.301Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

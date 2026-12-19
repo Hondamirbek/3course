@@ -1,0 +1,7 @@
+﻿C:\Program Files\Microsoft Visual Studio\18\Insiders\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(537,5): warning MSB8004: каталог Output заканчивается не косой чертой.  Этот экземпляр сборки добавит косую черту, поскольку она необходима для правильного определения каталога Output.
+  ConsoleApplication1.cpp
+C:\Users\honda\3 курс\Комп графика\ConsoleApplication1\ConsoleApplication1\ConsoleApplication1.cpp(347,53): warning C4244: аргумент: преобразование "double" в "GLfloat", возможна потеря данных
+C:\Users\honda\3 курс\Комп графика\ConsoleApplication1\ConsoleApplication1\ConsoleApplication1.cpp(347,22): warning C4244: аргумент: преобразование "double" в "GLfloat", возможна потеря данных
+C:\Users\honda\3 курс\Комп графика\ConsoleApplication1\ConsoleApplication1\ConsoleApplication1.cpp(352,52): warning C4244: аргумент: преобразование "double" в "GLfloat", возможна потеря данных
+C:\Users\honda\3 курс\Комп графика\ConsoleApplication1\ConsoleApplication1\ConsoleApplication1.cpp(352,22): warning C4244: аргумент: преобразование "double" в "GLfloat", возможна потеря данных
+  ConsoleApplication1.vcxproj -> C:\Users\honda\3 курс\Комп графика\ConsoleApplication1\ConsoleApplication1.exe

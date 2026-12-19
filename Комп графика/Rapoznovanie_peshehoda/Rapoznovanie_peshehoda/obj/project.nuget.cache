@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "KOxvuR8QaZ0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\honda\\3 курс\\Комп графика\\Rapoznovanie_peshehoda\\Rapoznovanie_peshehoda\\Rapoznovanie_peshehoda.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\honda\\.nuget\\packages\\microsoft.win32.systemevents\\7.0.0\\microsoft.win32.systemevents.7.0.0.nupkg.sha512",
+    "C:\\Users\\honda\\.nuget\\packages\\system.commandline\\2.0.0-beta4.22272.1\\system.commandline.2.0.0-beta4.22272.1.nupkg.sha512",
+    "C:\\Users\\honda\\.nuget\\packages\\system.drawing.common\\7.0.0\\system.drawing.common.7.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
